@@ -1,5 +1,5 @@
 # https://hub.docker.com/_/haproxy
-FROM haproxy:2.9-alpine@sha256:3e29449a6beed63262e36104adf531b4e41b359f61937303f5ea8607987b3748
+FROM haproxy:3.5-alpine@sha256:40615cff788b04aff0d6c8a4565cda3c3cdace27fcd2f637629d55f438fca609
 
 VOLUME [ "/certs" ]
 
